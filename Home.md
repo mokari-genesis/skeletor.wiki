@@ -1,15 +1,25 @@
-# Nilo Engineering Wiki
+# Mokari Engineering Wiki
 
-This wiki documents engineering conventions, workflows, and best practices
-for building and maintaining Nilo.
+Welcome to the Mokari engineering documentation.
 
-These conventions exist to keep the codebase clean, reviewable, and safe
-as the team grows.
+This wiki defines the conventions, workflows, and best practices used when
+building Nilo’s frontend and backend systems.
 
-## Core Documents
+These guidelines exist to:
+- keep changes small and reviewable,
+- keep `main` always deployable,
+- encourage clean, readable code,
+- protect sensitive healthcare data,
+- scale the team without slowing down.
+
+This wiki is a **living document**. If something no longer serves the team,
+propose an update via Pull Request or discussion.
+
+## Core Sections
 - [Workflow & GitHub Conventions](./workflow-and-github)
 - [Pull Request Guidelines](./pull-requests)
 - [Frontend Conventions](./frontend)
 - [Backend Conventions](./backend)
 - [Database & Migrations](./database)
+- [Clean Code Principles](./clean-code)
 - [Security & Data Privacy](./security)
