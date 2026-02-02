@@ -23,4 +23,3 @@ propose an update via Pull Request or discussion.
 - [Database & Migrations](./database)
 - [Clean Code Principles](./clean-code)
 - [Security & Data Privacy](./security)
-- [ER Diagram](./nilo)
